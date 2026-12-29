@@ -1,0 +1,10 @@
+# Vendor firmware / extracted blobs — analyse locally, never redistribute (EULA)
+images/*
+!images/README.md
+# Ghidra throwaway projects
+projects/*
+!projects/.gitkeep
+*.rep
+*.gpr
+*.lock
+*.lock~
